@@ -1,3 +1,0 @@
-### Arrays & Vectors
-* Pair
-  - 
