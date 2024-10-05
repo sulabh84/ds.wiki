@@ -2,14 +2,17 @@
 * [cpp-data-structures-algorithms-levelup-prateek-narang](https://www.udemy.com/course/cpp-data-structures-algorithms-levelup-prateek-narang)
 ### Arrays & Vectors
 * Pair
-  - find sum of 2 integer from a given array of unsorted integer for a given number, all unique
+  - find sum of 2 integer from a given array of unsorted integer for a given number, all unique [O(n)]
     + Array = [10, 5, 2 3, -6, 9, 11]
     + S = 4
   - answer is (-10,6)
 * Triplets
-  - Find all 3 distinct integer triplets whose sum is equal to given number
+  - Find all 3 distinct integer triplets whose sum is equal to given number [O(n2)]
   - number in triplet and triplet itself should be ordered in ascending order
   - Return null if no such triplet is available
   - ![image](https://github.com/user-attachments/assets/5cc21ee3-48f4-4b60-b97b-e38ea679e901)
-*  
+* Mountain
+  - ![Problem](https://github.com/user-attachments/assets/f194b47d-29a6-405b-9642-a8812e2f5260)
+  - ![image](https://github.com/user-attachments/assets/7d738d21-2c90-469e-b612-94bab77e80c6)
+  
 
