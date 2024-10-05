@@ -40,4 +40,8 @@
   - ![image](https://github.com/user-attachments/assets/93984661-73d9-444d-84fd-db16c622ea87)
   - ![image](https://github.com/user-attachments/assets/4323cdfa-edc0-4e71-b2c6-698d0d429c19)
   - ![image](https://github.com/user-attachments/assets/230b5159-27b2-401c-bcad-7a134166231b)
+### Bitwise Operator
+  - ![image](https://github.com/user-attachments/assets/be15b26f-f34f-476f-89d0-a730ba0f3365)
+  - ![image](https://github.com/user-attachments/assets/054f0fe3-939c-474f-ad16-7214b97f35cf)
+  - ![image](https://github.com/user-attachments/assets/14368b3a-d755-4e2a-a270-a0405045867a)
 * 
