@@ -11,8 +11,10 @@
   - number in triplet and triplet itself should be ordered in ascending order
   - Return null if no such triplet is available
   - ![image](https://github.com/user-attachments/assets/5cc21ee3-48f4-4b60-b97b-e38ea679e901)
-* Mountain [O(n)]
+* Mountain
   - ![Problem](https://github.com/user-attachments/assets/f194b47d-29a6-405b-9642-a8812e2f5260)
   - ![image](https://github.com/user-attachments/assets/7d738d21-2c90-469e-b612-94bab77e80c6)
-  
-
+* Longest Band
+  - ![image](https://github.com/user-attachments/assets/8f2e5d99-db60-42e8-bf82-804eb5e943ed)
+  - ![image](https://github.com/user-attachments/assets/cf1178fd-7294-4552-b9c7-e635175a2219)  
+* 
