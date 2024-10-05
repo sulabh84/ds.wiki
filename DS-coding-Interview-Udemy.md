@@ -11,7 +11,7 @@
   - number in triplet and triplet itself should be ordered in ascending order
   - Return null if no such triplet is available
   - ![image](https://github.com/user-attachments/assets/5cc21ee3-48f4-4b60-b97b-e38ea679e901)
-* Mountain
+* Mountain [O(n)]
   - ![Problem](https://github.com/user-attachments/assets/f194b47d-29a6-405b-9642-a8812e2f5260)
   - ![image](https://github.com/user-attachments/assets/7d738d21-2c90-469e-b612-94bab77e80c6)
   
