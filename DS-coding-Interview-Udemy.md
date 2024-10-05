@@ -35,6 +35,9 @@
   - ![image](https://github.com/user-attachments/assets/4b90c4e0-8ebc-48c4-8048-e02c63249fc1)
   - ![image](https://github.com/user-attachments/assets/e152aa45-c75c-485a-891f-e8bb652f7e15)
 * Check Subsets
-  - 
+  - ![image](https://github.com/user-attachments/assets/245846de-800e-4208-bcb2-9517484aacbe)
 * Sort Subsequences
+  - ![image](https://github.com/user-attachments/assets/93984661-73d9-444d-84fd-db16c622ea87)
+  - ![image](https://github.com/user-attachments/assets/4323cdfa-edc0-4e71-b2c6-698d0d429c19)
+  - ![image](https://github.com/user-attachments/assets/230b5159-27b2-401c-bcad-7a134166231b)
 * 
