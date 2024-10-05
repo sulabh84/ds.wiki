@@ -20,4 +20,9 @@
 * Rains [O(n)]
   - ![image](https://github.com/user-attachments/assets/90df1ece-283b-4997-8552-7e0249d771fe)
   - ![image](https://github.com/user-attachments/assets/eddda3e1-571f-47ab-a517-abb5e2f5b766)
-  
+* Subarray Sort
+  - ![image](https://github.com/user-attachments/assets/a4679a37-967f-4994-9801-e43d70718f60)
+* Min Swaps "Complex Problem"
+  - ![image](https://github.com/user-attachments/assets/9efac4d0-6e09-4f03-a9cc-5059f5aa6a30)
+  - ![image](https://github.com/user-attachments/assets/b6cfa06e-f681-47b6-aa2d-37bfad89edbd)
+  - 
