@@ -26,4 +26,10 @@
   - ![image](https://github.com/user-attachments/assets/9efac4d0-6e09-4f03-a9cc-5059f5aa6a30)
   - ![image](https://github.com/user-attachments/assets/b6cfa06e-f681-47b6-aa2d-37bfad89edbd)
 ### String Problems
+* Space20 
+* Tokenisation
+* Designing our own String Tokeniser
+* String key sort
+* Check Subsets
+* Sort Subsequences
 * 
