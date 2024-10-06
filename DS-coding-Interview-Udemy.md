@@ -69,4 +69,8 @@
   - ![image](https://github.com/user-attachments/assets/cb49446c-9548-4a1e-aee7-a4a519b9ec27)
   - ![image](https://github.com/user-attachments/assets/f05349bd-b8aa-4e96-a286-33786b78d5d3)
   - ![image](https://github.com/user-attachments/assets/48d8fa4f-af99-449a-b1e0-902a478c3cc4)
-  - 
+  - ![image](https://github.com/user-attachments/assets/4c4e7056-0dfd-4639-87ad-60a5d12ddc8b)
+  - ![image](https://github.com/user-attachments/assets/502ef80e-c94e-4566-90ef-7db46d20dc98)
+  - Output = 5
+  - ![image](https://github.com/user-attachments/assets/e0e89c75-9d31-4f0c-82cd-f1506e047964)
+
