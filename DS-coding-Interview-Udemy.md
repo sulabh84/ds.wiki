@@ -48,5 +48,9 @@
   - ![image](https://github.com/user-attachments/assets/05c7a546-4cc3-40da-9d13-d7170ef8b2df)
   - ![image](https://github.com/user-attachments/assets/9d7a6ede-0c3d-4926-83b7-27564defc5ec)
 * Check odd/even
-  - ![image](https://github.com/user-attachments/assets/ccac7adc-c9da-40c2-ae71-2ba2b588d6ef)
-
+  - ![image](https://github.com/user-attachments/assets/2b134f43-9b9c-4aaf-b7a3-3a2182d95f01)
+  - ![image](https://github.com/user-attachments/assets/27aa12f0-8c05-4993-b7d1-51995994524d)
+* Get ith Bit
+  - ![image](https://github.com/user-attachments/assets/1c38018d-be3b-4d23-a3f1-7bd3c4b955eb)
+  - ![image](https://github.com/user-attachments/assets/93feb30b-6d60-40b7-b02f-883ac21f1a1b)
+  - ewee
