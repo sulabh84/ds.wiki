@@ -47,5 +47,6 @@
   - ![image](https://github.com/user-attachments/assets/1c55d724-2162-4b58-8989-02c0c0dd924d)
   - ![image](https://github.com/user-attachments/assets/05c7a546-4cc3-40da-9d13-d7170ef8b2df)
   - ![image](https://github.com/user-attachments/assets/9d7a6ede-0c3d-4926-83b7-27564defc5ec)
-  - 
-* 
+* Check odd/even
+  - ![image](https://github.com/user-attachments/assets/ccac7adc-c9da-40c2-ae71-2ba2b588d6ef)
+
