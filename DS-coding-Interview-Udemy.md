@@ -53,4 +53,8 @@
 * Get ith Bit
   - ![image](https://github.com/user-attachments/assets/1c38018d-be3b-4d23-a3f1-7bd3c4b955eb)
   - ![image](https://github.com/user-attachments/assets/93feb30b-6d60-40b7-b02f-883ac21f1a1b)
-  - ewee
+  - ![image](https://github.com/user-attachments/assets/f6167022-60f8-492a-9764-cd0efd4f0ae3)
+  - ![image](https://github.com/user-attachments/assets/82cada19-f456-41c9-9ad8-bbee02ebf7b4)
+  - ![image](https://github.com/user-attachments/assets/950fbd85-1cc3-441a-a4ec-ef963db1f5fa)
+  - ![image](https://github.com/user-attachments/assets/3ebde7a5-68eb-4b20-a186-bb8b63b194db)
+  - ![image](https://github.com/user-attachments/assets/9b22138e-0005-470c-85f2-994cbad4691c)
