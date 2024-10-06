@@ -73,4 +73,14 @@
   - ![image](https://github.com/user-attachments/assets/502ef80e-c94e-4566-90ef-7db46d20dc98)
   - Output = 5
   - ![image](https://github.com/user-attachments/assets/e0e89c75-9d31-4f0c-82cd-f1506e047964)
+* Two Power
+
+* Counting Set Bits
+
+* Counting Bits Hack
+
+* Fast Exponentiation
+
+* Problem - Decimal to Binary
+
 
