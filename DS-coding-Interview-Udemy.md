@@ -80,10 +80,16 @@
 * Counting Set Bits
   - ![image](https://github.com/user-attachments/assets/6d70c264-9f6a-4c24-99c9-77cc9c4a0fe6)
   - ![image](https://github.com/user-attachments/assets/cdf600d3-1b30-40ac-a343-e0c23ff5f0ca)
+  - time taken is log(n)
+  - ![image](https://github.com/user-attachments/assets/18de3514-cd5f-431a-91b4-034614e95a60)
 * Counting Bits Hack
-
+  - ![image](https://github.com/user-attachments/assets/7a7fe452-da2a-4134-abab-2d24e50fb6ad)
 * Fast Exponentiation
-
+  - ![image](https://github.com/user-attachments/assets/23869132-fab1-4a1f-8d52-16cde5844c9a)
+  - for any number there will a log(N) set bits
+  - ![image](https://github.com/user-attachments/assets/4b0091fd-f1e0-431a-ab30-60527f4a7e4b)
+  - ![image](https://github.com/user-attachments/assets/11d4265f-6340-4530-a7d6-3935b866762c)
 * Problem - Decimal to Binary
-
+  - ![image](https://github.com/user-attachments/assets/fd2700d7-749b-4bd6-adab-a00d7d6293ec)
+  - ![image](https://github.com/user-attachments/assets/0dd58155-ce4b-44a2-8ebf-8c660b67458c)
 
