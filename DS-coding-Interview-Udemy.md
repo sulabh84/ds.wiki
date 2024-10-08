@@ -74,9 +74,12 @@
   - Output = 5
   - ![image](https://github.com/user-attachments/assets/e0e89c75-9d31-4f0c-82cd-f1506e047964)
 * Two Power
-
+  - if (n & (n-1))==0 means the n is a power of 2 otherwise not
+  - ![image](https://github.com/user-attachments/assets/6fb5e209-fc8c-4e87-91a8-d05cac949103)
+  - ![image](https://github.com/user-attachments/assets/2cd18204-68b1-4821-b030-5824dd514d68)
 * Counting Set Bits
-
+  - ![image](https://github.com/user-attachments/assets/6d70c264-9f6a-4c24-99c9-77cc9c4a0fe6)
+  - ![image](https://github.com/user-attachments/assets/cdf600d3-1b30-40ac-a343-e0c23ff5f0ca)
 * Counting Bits Hack
 
 * Fast Exponentiation
