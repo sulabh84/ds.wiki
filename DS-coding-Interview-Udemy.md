@@ -93,7 +93,15 @@
   - ![image](https://github.com/user-attachments/assets/fd2700d7-749b-4bd6-adab-a00d7d6293ec)
   - ![image](https://github.com/user-attachments/assets/0dd58155-ce4b-44a2-8ebf-8c660b67458c)
 ### Sliding Window Problems
-* ![image](https://github.com/user-attachments/assets/14aa4daf-4d78-4dd1-9b63-d9a2ed9e5ad1)
-* ![image](https://github.com/user-attachments/assets/b8fe879a-7953-4b9f-a313-f5d4d63e4c22)
-* ![image](https://github.com/user-attachments/assets/4c727833-e4cb-4843-b630-9999145076c9)
-* 
+* Introduction
+  - ![image](https://github.com/user-attachments/assets/14aa4daf-4d78-4dd1-9b63-d9a2ed9e5ad1)
+  - ![image](https://github.com/user-attachments/assets/b8fe879a-7953-4b9f-a313-f5d4d63e4c22)
+  - ![image](https://github.com/user-attachments/assets/4c727833-e4cb-4843-b630-9999145076c9)
+* Housing (Two Pointer)
+  - ![image](https://github.com/user-attachments/assets/bd4bd1d3-fe3b-43d5-9e7e-d164b491eb14)
+  - ![image](https://github.com/user-attachments/assets/ab3669d7-e1b3-4b37-9e17-67374d4fa163)
+  - ![image](https://github.com/user-attachments/assets/8aeb90d7-b2f5-4614-ab55-af0fb0e65a71)
+* Unique Substring (Hashing)
+  - dsfd
+* String Window
+  - sdfs
