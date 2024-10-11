@@ -111,4 +111,5 @@
   - ![image](https://github.com/user-attachments/assets/03603305-8503-42cc-bcbe-66ef201c83af)
   - ![image](https://github.com/user-attachments/assets/c9c31b7d-5f6d-467b-b62b-c759dcdfcceb)
 * String Window
-  - sdfs
+  - ![image](https://github.com/user-attachments/assets/51911f21-9d71-42a9-a0d9-8014709755c5)
+  - ![image](https://github.com/user-attachments/assets/8894de3d-b092-4dda-980a-59baff0e5c55)
