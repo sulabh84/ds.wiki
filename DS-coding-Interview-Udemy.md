@@ -121,8 +121,10 @@
   - ![image](https://github.com/user-attachments/assets/e3de41e6-65ee-4fb6-9940-5e8a574ecbc7)
   - ![image](https://github.com/user-attachments/assets/1d5af97e-84ed-4aee-9321-37d7d22734c8)
   - ![image](https://github.com/user-attachments/assets/a8d03b96-3dae-4932-8b09-8fb993f95aad)
-* Inversion Sort
-  - dfsd
+* Inversion Count
+  - ![image](https://github.com/user-attachments/assets/09a63bea-da8f-4861-8af1-df2390fc748c)
+  - ![image](https://github.com/user-attachments/assets/a736324a-b3c6-4e37-aecf-ccfc0f710532)
+  - 
 * Quick Sort
 * Quick Select
 * Smallest String
