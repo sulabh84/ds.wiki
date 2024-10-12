@@ -128,6 +128,12 @@
   - ![image](https://github.com/user-attachments/assets/deac71eb-ff94-4d78-9585-021e40324cd6)
   - ![image](https://github.com/user-attachments/assets/127e27ee-f5b2-49c1-b142-2e05cd1adb19)
 * Quick Sort
+  - ![image](https://github.com/user-attachments/assets/bb52b1d7-8b36-4876-b069-5a8f46bd1f68)
+  - ![image](https://github.com/user-attachments/assets/3cf5d650-f9ed-4758-becb-97d7033f0b75)
+  - ![image](https://github.com/user-attachments/assets/cb606821-fd73-45fe-9071-21ce721b6d30)
+  - ![image](https://github.com/user-attachments/assets/15a0e830-7f63-471c-aa91-d2c7375f9816)
+  - ![image](https://github.com/user-attachments/assets/286dbeb7-264a-4fcb-9dcd-903de9d0d2b0)
+  - 
 * Quick Select
 * Smallest String
 * Sparse Search
