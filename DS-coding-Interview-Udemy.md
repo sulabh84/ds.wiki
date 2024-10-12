@@ -161,6 +161,11 @@
   - ![image](https://github.com/user-attachments/assets/4f839d97-979a-4118-a9eb-820af84b6cda)
   - ![image](https://github.com/user-attachments/assets/731eec56-8d4c-47df-baf9-c5d92b48133e)
 * Rotated Search
+  - ![image](https://github.com/user-attachments/assets/b1ee05e5-ec7e-4097-a113-b0274fdc7a96)
+  - ![image](https://github.com/user-attachments/assets/d4ee9546-dff1-4c43-aedf-7b48b3927b52)
+  - ![image](https://github.com/user-attachments/assets/2bb387db-e601-435d-bb12-d3bab53f9aeb)
+  - ![image](https://github.com/user-attachments/assets/0d699f48-6933-46a2-b490-5edd8aff1da6)
+  - ![image](https://github.com/user-attachments/assets/ccbac798-4afb-44d3-abe9-124de4100ad3)
 * Finding Roots
 * Aggressive Cows [Spoj]
 * Min Pairs
