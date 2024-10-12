@@ -137,7 +137,11 @@
 * Quick Select
   - ![image](https://github.com/user-attachments/assets/be20cedf-f264-43d9-9438-91913e549fa9)
   - ![image](https://github.com/user-attachments/assets/fcfa3c16-1281-4704-b537-c13aa8feafd2)
-  - 
+  - ![image](https://github.com/user-attachments/assets/f38b8ccd-a1c0-40cc-8b53-14655f06ff7a)
 * Smallest String
+  - ![image](https://github.com/user-attachments/assets/787f421f-4deb-406b-b9c4-353acebe1420)
+  - ![image](https://github.com/user-attachments/assets/9a05fcea-f1cc-4689-bf8d-c8c505ecf61c)
+  - ![image](https://github.com/user-attachments/assets/f02e670a-a1dd-45a5-86c4-befb3879eb60)
+  - kkjsdf
 * Sparse Search
 * 
