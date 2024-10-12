@@ -124,7 +124,8 @@
 * Inversion Count
   - ![image](https://github.com/user-attachments/assets/09a63bea-da8f-4861-8af1-df2390fc748c)
   - ![image](https://github.com/user-attachments/assets/a736324a-b3c6-4e37-aecf-ccfc0f710532)
-  - 
+  - ![image](https://github.com/user-attachments/assets/8a7f8e4c-df7d-47bb-bc99-7afc765ad0ec)
+  - dfssd
 * Quick Sort
 * Quick Select
 * Smallest String
