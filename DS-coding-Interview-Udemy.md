@@ -150,4 +150,14 @@
   - ![image](https://github.com/user-attachments/assets/53d53949-fc96-42a5-a90f-b360b8ca2c5b)
   - ![image](https://github.com/user-attachments/assets/2d201dca-0c54-4750-9a4a-90b3281c85bf)
   - ![image](https://github.com/user-attachments/assets/9a631dfb-0a39-4fda-8f7e-9143ae8473ba)
-* 
+### binary search
+* Binary search
+  - ![image](https://github.com/user-attachments/assets/e19ba7b9-4bc9-417e-afee-5135d7e7b67b)
+  - ![image](https://github.com/user-attachments/assets/0a5ccf27-1b14-47fa-af4c-09ba75317187)
+* Frequency Count
+* Rotated Search
+* Finding Roots
+* Aggressive Cows [Spoj]
+* Min Pairs
+* Game of Greed Concept
+
