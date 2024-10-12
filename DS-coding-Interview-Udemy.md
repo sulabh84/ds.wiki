@@ -133,8 +133,11 @@
   - ![image](https://github.com/user-attachments/assets/cb606821-fd73-45fe-9071-21ce721b6d30)
   - ![image](https://github.com/user-attachments/assets/15a0e830-7f63-471c-aa91-d2c7375f9816)
   - ![image](https://github.com/user-attachments/assets/286dbeb7-264a-4fcb-9dcd-903de9d0d2b0)
-  - 
+  - ![image](https://github.com/user-attachments/assets/7cb1024b-7876-4e1c-9a77-2a91ddd814e8)
 * Quick Select
+  - ![image](https://github.com/user-attachments/assets/be20cedf-f264-43d9-9438-91913e549fa9)
+  - ![image](https://github.com/user-attachments/assets/fcfa3c16-1281-4704-b537-c13aa8feafd2)
+  - 
 * Smallest String
 * Sparse Search
 * 
