@@ -167,6 +167,8 @@
   - ![image](https://github.com/user-attachments/assets/0d699f48-6933-46a2-b490-5edd8aff1da6)
   - ![image](https://github.com/user-attachments/assets/ccbac798-4afb-44d3-abe9-124de4100ad3)
 * Finding Roots
+  - ![image](https://github.com/user-attachments/assets/1df723d3-a820-41e1-92ad-7f3a4ed39b66)
+  - sdfsd
 * Aggressive Cows [Spoj]
 * Min Pairs
 * Game of Greed Concept
