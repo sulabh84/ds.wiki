@@ -155,6 +155,11 @@
   - ![image](https://github.com/user-attachments/assets/e19ba7b9-4bc9-417e-afee-5135d7e7b67b)
   - ![image](https://github.com/user-attachments/assets/0a5ccf27-1b14-47fa-af4c-09ba75317187)
 * Frequency Count
+  - ![image](https://github.com/user-attachments/assets/32d07a2f-9571-44cc-98a1-7fd18314e655)
+  - ![image](https://github.com/user-attachments/assets/c2415796-a5c8-4ab6-b929-d4ad8ca87056)
+  - ![image](https://github.com/user-attachments/assets/292f7008-1d68-4907-b454-880dd2b24a94)
+  - ![image](https://github.com/user-attachments/assets/4f839d97-979a-4118-a9eb-820af84b6cda)
+  - ![image](https://github.com/user-attachments/assets/731eec56-8d4c-47df-baf9-c5d92b48133e)
 * Rotated Search
 * Finding Roots
 * Aggressive Cows [Spoj]
