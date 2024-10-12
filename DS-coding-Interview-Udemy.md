@@ -181,6 +181,8 @@
   - ![image](https://github.com/user-attachments/assets/f034be78-d644-427d-87ec-d4b067b67a6c)
 * Min Pairs
   - ![image](https://github.com/user-attachments/assets/238b529f-560c-498c-a605-6d9b66c4e5d7)
-  - sdfsd
+  - ![image](https://github.com/user-attachments/assets/5ac5ce85-e360-49e1-8e4e-696b253a027d)
+  - ![image](https://github.com/user-attachments/assets/560a5862-fc72-4ee9-8c12-3f711f677bf6)
+  - ![image](https://github.com/user-attachments/assets/3c4388e2-7f77-4b9b-8400-ed35ec362ff4)
 * Game of Greed Concept
 
