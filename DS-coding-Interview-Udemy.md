@@ -144,5 +144,7 @@
   - ![image](https://github.com/user-attachments/assets/f02e670a-a1dd-45a5-86c4-befb3879eb60)
   - ![image](https://github.com/user-attachments/assets/b6b829b5-f24a-4273-898b-49a67cf1df99)
 * Sparse Search
-  - 
+  - ![image](https://github.com/user-attachments/assets/eaa5a26c-0e51-4f90-932a-087a0db06891)
+  - ![image](https://github.com/user-attachments/assets/b073fa11-650e-4aac-b60c-47e975fc0e6a)
+  - ![image](https://github.com/user-attachments/assets/9f0b1810-1809-45fd-bd42-49448164758b)
 * 
