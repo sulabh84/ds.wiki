@@ -125,7 +125,8 @@
   - ![image](https://github.com/user-attachments/assets/09a63bea-da8f-4861-8af1-df2390fc748c)
   - ![image](https://github.com/user-attachments/assets/a736324a-b3c6-4e37-aecf-ccfc0f710532)
   - ![image](https://github.com/user-attachments/assets/8a7f8e4c-df7d-47bb-bc99-7afc765ad0ec)
-  - dfssd
+  - ![image](https://github.com/user-attachments/assets/deac71eb-ff94-4d78-9585-021e40324cd6)
+  - ![image](https://github.com/user-attachments/assets/127e27ee-f5b2-49c1-b142-2e05cd1adb19)
 * Quick Sort
 * Quick Select
 * Smallest String
