@@ -174,6 +174,13 @@
   - ![image](https://github.com/user-attachments/assets/59e50d51-ddf9-4b0e-953f-fdac76e93eee)
   - ![image](https://github.com/user-attachments/assets/909c9430-a3f7-497d-aa60-2ab710020e33)
 * Aggressive Cows [Spoj]
+  - ![image](https://github.com/user-attachments/assets/aac37200-8056-4458-a370-82bcc25a16be)
+  - ![image](https://github.com/user-attachments/assets/288002a4-4a70-4600-866d-203fc5d082b7)
+  - ![image](https://github.com/user-attachments/assets/664136ef-332a-4f4d-b89f-00bdb2b6355f)
+  - ![image](https://github.com/user-attachments/assets/f95dab9d-83d9-449e-89f6-e9fe97bf58f7)
+  - ![image](https://github.com/user-attachments/assets/f034be78-d644-427d-87ec-d4b067b67a6c)
 * Min Pairs
+  - ![image](https://github.com/user-attachments/assets/238b529f-560c-498c-a605-6d9b66c4e5d7)
+  - sdfsd
 * Game of Greed Concept
 
