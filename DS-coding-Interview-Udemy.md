@@ -252,3 +252,22 @@
         return 0;
     }
 ```
+### Recursion Problems
+* <img width="611" height="398" alt="image" src="https://github.com/user-attachments/assets/834663ca-a80b-4990-878e-378bd8e2cffd" />
+* We have one branch a time in the memory not all the branches
+* dfsf
+* sdfd
+* dfsf
+* sdfd
+* dfsf
+* sdfd
+* dfsf
+* sdfd
+* dfsf
+* sdfd
+* dfsf
+* sdfd
+* dfsf
+* sdfd
+* dfsf
+
