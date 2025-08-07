@@ -255,10 +255,10 @@
 ### Recursion Problems
 * <img width="611" height="398" alt="image" src="https://github.com/user-attachments/assets/834663ca-a80b-4990-878e-378bd8e2cffd" />
 * We have one branch a time in the memory not all the branches
-* dfsf
-* sdfd
-* dfsf
-* sdfd
+* <img width="594" height="396" alt="image" src="https://github.com/user-attachments/assets/6bb3c828-f4a8-46e2-b27e-0702d7ac72e4" />
+* <img width="621" height="442" alt="image" src="https://github.com/user-attachments/assets/34cbe1f1-fc2e-4abb-8c50-aaf120293fb7" />
+* <img width="764" height="341" alt="image" src="https://github.com/user-attachments/assets/22c6ca8e-c3d6-4b86-87a8-5dda71c4fdab" />
+* <img width="462" height="338" alt="image" src="https://github.com/user-attachments/assets/14b1c379-1be9-4389-a4ad-ce6c4d99c563" />
 * dfsf
 * sdfd
 * dfsf
