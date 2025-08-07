@@ -1,7 +1,8 @@
 ### Reference
 * [cpp-data-structures-algorithms-levelup-prateek-narang](https://www.udemy.com/course/cpp-data-structures-algorithms-levelup-prateek-narang)
 * <img width="549" height="384" alt="image" src="https://github.com/user-attachments/assets/0f336b07-acd4-4b38-8522-053deb126cf5" />
-* [github](https://github.com/coding-minutes/dsa-levelUp-solutions-cpp)
+* [C++ github](https://github.com/coding-minutes/dsa-levelUp-solutions-cpp)
+* [Java Github](https://github.com/coding-minutes/data-structures-and-algorithms-level-up-java)
 ### Arrays & Vectors
 * Pair [O(n)]
   - find sum of 2 integer from a given array of unsorted integer for a given number, all unique 
