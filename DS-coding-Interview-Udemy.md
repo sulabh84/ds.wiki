@@ -9,6 +9,7 @@
     + Array = [10, 5, 2 3, -6, 9, 11]
     + S = 4
   - answer is (-10,6)
+  - <img width="428" height="304" alt="image" src="https://github.com/user-attachments/assets/682d1e63-70fc-4f9f-b65c-d5a066669c78" />
 * Triplets [O(n2)]
   - Find all 3 distinct integer triplets whose sum is equal to given number
   - number in triplet and triplet itself should be ordered in ascending order
