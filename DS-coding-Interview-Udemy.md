@@ -15,6 +15,7 @@
   - number in triplet and triplet itself should be ordered in ascending order
   - Return null if no such triplet is available
   - ![image](https://github.com/user-attachments/assets/5cc21ee3-48f4-4b60-b97b-e38ea679e901)
+  - apply the sort first then below pair solution
   - <img width="517" height="490" alt="image" src="https://github.com/user-attachments/assets/ae89c78a-f1ad-46c9-98a1-ae87f0389936" />
 * Mountain
   - ![Problem](https://github.com/user-attachments/assets/f194b47d-29a6-405b-9642-a8812e2f5260)
