@@ -20,7 +20,7 @@
 * Mountain
   - ![Problem](https://github.com/user-attachments/assets/f194b47d-29a6-405b-9642-a8812e2f5260)
   - ![image](https://github.com/user-attachments/assets/7d738d21-2c90-469e-b612-94bab77e80c6)
-  - <img width="572" height="728" alt="image" src="https://github.com/user-attachments/assets/220981e0-a49e-4007-949b-f3211684911a" />
+  - <img width="557" height="767" alt="image" src="https://github.com/user-attachments/assets/9e0e9b71-9ac9-459b-b721-d1f68e843760" />
 * Longest Band [O(n)]
   - ![image](https://github.com/user-attachments/assets/8f2e5d99-db60-42e8-bf82-804eb5e943ed)
   - ![image](https://github.com/user-attachments/assets/cf1178fd-7294-4552-b9c7-e635175a2219)  
