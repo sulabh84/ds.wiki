@@ -24,6 +24,7 @@
 * Longest Band [O(n)]
   - ![image](https://github.com/user-attachments/assets/8f2e5d99-db60-42e8-bf82-804eb5e943ed)
   - ![image](https://github.com/user-attachments/assets/cf1178fd-7294-4552-b9c7-e635175a2219)  
+  - wefwe
 * Rains [O(n)]
   - ![image](https://github.com/user-attachments/assets/90df1ece-283b-4997-8552-7e0249d771fe)
   - ![image](https://github.com/user-attachments/assets/eddda3e1-571f-47ab-a517-abb5e2f5b766)
