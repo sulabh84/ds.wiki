@@ -28,6 +28,7 @@
 * Rains [O(n)]
   - <img width="560" height="371" alt="image" src="https://github.com/user-attachments/assets/59d83142-dd7a-45b1-b2c1-4a2360bc91db" />
   - ![image](https://github.com/user-attachments/assets/eddda3e1-571f-47ab-a517-abb5e2f5b766)
+  - <img width="624" height="167" alt="image" src="https://github.com/user-attachments/assets/dad8c948-61c9-4842-9d40-34b959541918" />
 * Subarray Sort
   - ![image](https://github.com/user-attachments/assets/a4679a37-967f-4994-9801-e43d70718f60)
 * Min Swaps "Complex Problem"
