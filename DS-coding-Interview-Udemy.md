@@ -26,7 +26,7 @@
   - ![image](https://github.com/user-attachments/assets/cf1178fd-7294-4552-b9c7-e635175a2219)  
   - <img width="765" height="692" alt="image" src="https://github.com/user-attachments/assets/09559bf2-bc85-439e-947c-3252d92b03e3" />
 * Rains [O(n)]
-  - ![image](https://github.com/user-attachments/assets/90df1ece-283b-4997-8552-7e0249d771fe)
+  - <img width="560" height="371" alt="image" src="https://github.com/user-attachments/assets/59d83142-dd7a-45b1-b2c1-4a2360bc91db" />
   - ![image](https://github.com/user-attachments/assets/eddda3e1-571f-47ab-a517-abb5e2f5b766)
 * Subarray Sort
   - ![image](https://github.com/user-attachments/assets/a4679a37-967f-4994-9801-e43d70718f60)
