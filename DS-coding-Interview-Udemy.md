@@ -31,7 +31,6 @@
   - <img width="624" height="167" alt="image" src="https://github.com/user-attachments/assets/dad8c948-61c9-4842-9d40-34b959541918" />
   - <img width="424" height="162" alt="image" src="https://github.com/user-attachments/assets/386d66d1-ad9d-4948-ba9a-82bebc2a680b" />
   - <img width="643" height="418" alt="image" src="https://github.com/user-attachments/assets/af7ea581-5a22-4cad-9150-e64534ce3174" />
-  - <img width="719" height="255" alt="image" src="https://github.com/user-attachments/assets/aa1dc49a-23a8-4e41-b248-78f051e42cd9" />
   - <img width="678" height="637" alt="image" src="https://github.com/user-attachments/assets/96bba68a-3666-4513-a0e1-abad76c079da" />
 * Subarray Sort
   - ![image](https://github.com/user-attachments/assets/a4679a37-967f-4994-9801-e43d70718f60)
