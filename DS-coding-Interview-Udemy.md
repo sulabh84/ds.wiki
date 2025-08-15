@@ -36,7 +36,8 @@
   - ![image](https://github.com/user-attachments/assets/a4679a37-967f-4994-9801-e43d70718f60)
   - First approach with sorting the array and check with O(nlogn) complexity
   - <img width="542" height="550" alt="image" src="https://github.com/user-attachments/assets/148a75a8-e9fc-4248-aed7-241f2094fb46" />
-  - sfsdf
+  - <img width="1210" height="569" alt="image" src="https://github.com/user-attachments/assets/4786388c-6fd0-4ef1-bbde-b747207f4019" />
+  - sdfsdf
 * Min Swaps "Complex Problem"
   - ![image](https://github.com/user-attachments/assets/9efac4d0-6e09-4f03-a9cc-5059f5aa6a30)
   - ![image](https://github.com/user-attachments/assets/b6cfa06e-f681-47b6-aa2d-37bfad89edbd)
