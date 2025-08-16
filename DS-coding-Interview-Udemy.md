@@ -43,6 +43,9 @@
 * Min Swaps "Complex Problem"
   - ![image](https://github.com/user-attachments/assets/9efac4d0-6e09-4f03-a9cc-5059f5aa6a30)
   - ![image](https://github.com/user-attachments/assets/b6cfa06e-f681-47b6-aa2d-37bfad89edbd)
+  - <img width="668" height="396" alt="image" src="https://github.com/user-attachments/assets/6c3a03ae-6c44-4806-a035-ed74d636aa0d" />
+  - <img width="555" height="273" alt="image" src="https://github.com/user-attachments/assets/1cb34c58-d876-43c2-a713-0ed55a62f5ab" />
+  - sdfsd
 ### String Problems
 * Space20 
   - ![image](https://github.com/user-attachments/assets/c613591b-e576-4030-8a62-d85816caf725)
