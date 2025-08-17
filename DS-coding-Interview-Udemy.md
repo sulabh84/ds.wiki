@@ -45,7 +45,9 @@
   - ![image](https://github.com/user-attachments/assets/b6cfa06e-f681-47b6-aa2d-37bfad89edbd)
   - <img width="668" height="396" alt="image" src="https://github.com/user-attachments/assets/6c3a03ae-6c44-4806-a035-ed74d636aa0d" />
   - <img width="555" height="273" alt="image" src="https://github.com/user-attachments/assets/1cb34c58-d876-43c2-a713-0ed55a62f5ab" />
-  - sdfsd
+  - <img width="701" height="362" alt="image" src="https://github.com/user-attachments/assets/877401b2-5df3-425d-94ac-52908bf36f53" />
+  - <img width="1279" height="638" alt="image" src="https://github.com/user-attachments/assets/ef6e612d-75bc-4b8a-b2ec-2152180b1df0" />
+  - <img width="703" height="407" alt="image" src="https://github.com/user-attachments/assets/06eede31-05b0-45e3-8c7d-3ea5db7507ad" />
 ### String Problems
 * Space20 
   - ![image](https://github.com/user-attachments/assets/c613591b-e576-4030-8a62-d85816caf725)
